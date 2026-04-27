@@ -2,6 +2,11 @@ export default function Home() {
   return (
     <main style={{padding:20,fontFamily:'Arial, sans-serif'}}>
       <h1>TODO List API - Documentation</h1>
+      <p style={{marginBottom:16}}>
+        <a href="/login" style={{marginRight:12}}>Login</a>
+        <a href="/register" style={{marginRight:12}}>Register</a>
+        <a href="/todos">My TODOs</a>
+      </p>
       <p>This simple API uses JWT auth. All write and read endpoints under <code>/api/todos</code> require the header <code>Authorization: Bearer &lt;token&gt;</code>.</p>
 
       <h2>Auth</h2>

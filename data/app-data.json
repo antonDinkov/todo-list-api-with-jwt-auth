@@ -28,6 +28,18 @@
       "username": "peter",
       "passwordHash": "$2b$10$ok80OS4.KZ881s1olkqjpusuVXCfQp7uvGrTNX6K8yv4mOgivrgiS",
       "todos": []
+    },
+    {
+      "username": "ivan",
+      "passwordHash": "$2b$10$0BqCM4liCRZiX5C2K2MX5.s9pGu9ManPcIThfDLBep4uuGcFPAhfm",
+      "todos": [
+        {
+          "id": "mogsyh2c65jwxr",
+          "title": "this is the ivan is first todo",
+          "isCompleted": false,
+          "createdDate": "2026-04-27T06:14:42.660Z"
+        }
+      ]
     }
   ]
 }
