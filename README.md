@@ -1,3 +1,22 @@
+# TODO List API (Next.js)
+
+Simple Next.js app exposing a TODO List API with JWT auth and file-backed storage.
+
+Quick start
+
+```bash
+npm install
+npm run dev
+```
+
+Endpoints
+- `POST /api/auth/register` — body: `{ username, password }` → `{ token }`
+- `POST /api/auth/login` — body: `{ username, password }` → `{ token }`
+- `GET /api/todos` — list (auth required)
+- `POST /api/todos` — create (auth required)
+- `GET|PUT|DELETE /api/todos/:id` — item operations (auth required)
+
+Data file: `data/app-data.json`
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

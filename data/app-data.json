@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "passwordHash": "$2b$10$TgLdvYS8EfcMWq6Z3.R9FOOKxao5/RFD1iqFWy9d74UfxOKrRLwvW",
+      "todos": [
+        {
+          "id": "mogsjlnsdbh7nl",
+          "title": "First todo",
+          "isCompleted": false,
+          "createdDate": "2026-04-27T06:03:08.776Z"
+        },
+        {
+          "id": "mogskbsdibcmv1",
+          "title": "Second todo",
+          "isCompleted": false,
+          "createdDate": "2026-04-27T06:03:42.637Z"
+        },
+        {
+          "id": "mogsliy6lm6o5d",
+          "title": "3rd todo",
+          "isCompleted": false,
+          "createdDate": "2026-04-27T06:04:38.574Z"
+        }
+      ]
+    },
+    {
+      "username": "peter",
+      "passwordHash": "$2b$10$ok80OS4.KZ881s1olkqjpusuVXCfQp7uvGrTNX6K8yv4mOgivrgiS",
+      "todos": []
+    }
+  ]
+}
